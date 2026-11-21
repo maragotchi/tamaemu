@@ -71,5 +71,5 @@ The Tamagotchi firmware is not part of this project. It is not covered by the li
 
 ## Disclosure
 
-AI assistance was used as a tool to create this program.
+AI was utilised. Used as a tool, not as a replacement for my brain. 
 
