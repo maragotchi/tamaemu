@@ -69,3 +69,7 @@ Per the license: do not create closed-source projects with this software and do 
 
 The Tamagotchi firmware is not part of this project. It is not covered by the license. You must supply your own dump from hardware you legally own.
 
+## Disclosure
+
+AI assistance was used as a tool to create this program.
+
